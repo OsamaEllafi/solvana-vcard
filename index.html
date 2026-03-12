@@ -1,0 +1,219 @@
+﻿<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solvana | بطاقة تعريف</title>
+    <meta name="description" content="سولفانا لتوريد وتركيب منظومات الكهروضوئية - بطاقة تعريف المدير العام">
+    <link rel="icon" type="image/jpeg" href="solvana_icon.jpeg">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Cairo:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- html2canvas for screenshot capture -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+</head>
+<body>
+    <!-- Animated background particles -->
+    <div class="bg-particles">
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+    </div>
+
+    <!-- Ambient glow effects -->
+    <div class="ambient-glow glow-1"></div>
+    <div class="ambient-glow glow-2"></div>
+    <div class="ambient-glow glow-3"></div>
+
+    <div class="vcard-container">
+        <!-- Top accent line -->
+        <div class="accent-line"></div>
+
+        <!-- Header Section with Logo -->
+        <header class="vcard-header">
+            <div class="logo-wrapper">
+                <div class="logo-ring"></div>
+                <div class="logo-ring ring-2"></div>
+                <img src="solvana_icon.jpeg" alt="Solvana Logo" class="company-logo" id="company-logo">
+            </div>
+            <div class="company-info">
+                <h1 class="company-name-ar">سولفانا</h1>
+                <p class="company-tagline-ar">لتوريد وتركيب منظومات الكهروضوئية</p>
+                <div class="company-name-en">SOLVANA</div>
+                <p class="company-tagline-en">Photovoltaic Systems Supply & Installation</p>
+            </div>
+        </header>
+
+        <!-- Divider -->
+        <div class="section-divider">
+            <div class="divider-line"></div>
+            <div class="divider-icon">
+                <i class="fas fa-solar-panel"></i>
+            </div>
+            <div class="divider-line"></div>
+        </div>
+
+        <!-- Personal Info Section -->
+        <section class="personal-section">
+            <div class="person-name-ar">ا.م نضال عبد الحميد قريو</div>
+            <div class="person-title">
+                <span class="title-badge">المدير العام</span>
+                <span class="title-badge-en">General Manager</span>
+            </div>
+        </section>
+
+        <!-- Contact Details -->
+        <section class="contact-section">
+            <a href="tel:+218922991991" class="contact-item" id="phone-link">
+                <div class="contact-icon-wrapper">
+                    <i class="fas fa-phone-alt"></i>
+                </div>
+                <div class="contact-details">
+                    <span class="contact-label">هاتف</span>
+                    <span class="contact-value" dir="ltr">0922 991 991</span>
+                </div>
+                <div class="contact-arrow">
+                    <i class="fas fa-chevron-left"></i>
+                </div>
+            </a>
+
+            <a href="mailto:ned.grewo@solavan-ly.com" class="contact-item" id="email-link">
+                <div class="contact-icon-wrapper email-icon">
+                    <i class="fas fa-envelope"></i>
+                </div>
+                <div class="contact-details">
+                    <span class="contact-label">البريد الإلكتروني</span>
+                    <span class="contact-value" dir="ltr">ned.grewo@solavan-ly.com</span>
+                </div>
+                <div class="contact-arrow">
+                    <i class="fas fa-chevron-left"></i>
+                </div>
+            </a>
+
+            <a href="https://wa.me/218922991991" target="_blank" class="contact-item" id="whatsapp-link">
+                <div class="contact-icon-wrapper whatsapp-icon">
+                    <i class="fab fa-whatsapp"></i>
+                </div>
+                <div class="contact-details">
+                    <span class="contact-label">واتساب</span>
+                    <span class="contact-value" dir="ltr">0922 991 991</span>
+                </div>
+                <div class="contact-arrow">
+                    <i class="fas fa-chevron-left"></i>
+                </div>
+            </a>
+        </section>
+
+        <!-- Action Buttons -->
+        <section class="action-section">
+            <a href="tel:+218922991991" class="action-btn call-btn" id="call-button">
+                <i class="fas fa-phone-alt"></i>
+                <span>اتصال</span>
+            </a>
+            <a href="mailto:ned.grewo@solavan-ly.com" class="action-btn email-btn" id="email-button">
+                <i class="fas fa-envelope"></i>
+                <span>بريد</span>
+            </a>
+            <a href="https://wa.me/218922991991" target="_blank" class="action-btn whatsapp-btn" id="whatsapp-button">
+                <i class="fab fa-whatsapp"></i>
+                <span>واتساب</span>
+            </a>
+            <button class="action-btn save-btn" id="save-contact" onclick="saveAsImage()">
+                <i class="fas fa-download"></i>
+                <span>حفظ</span>
+            </button>
+        </section>
+
+        <!-- Footer -->
+        <footer class="vcard-footer">
+            <div class="footer-divider"></div>
+            <div class="footer-content">
+                <div class="energy-badge">
+                    <i class="fas fa-bolt"></i>
+                    <span>طاقة متجددة لمستقبل أفضل</span>
+                    <i class="fas fa-bolt"></i>
+                </div>
+                <p class="copyright">© 2025 Solvana. All rights reserved.</p>
+            </div>
+        </footer>
+    </div>
+
+    <script>
+        // Save vCard as image
+        async function saveAsImage() {
+            const btn = document.getElementById('save-contact');
+            const originalHTML = btn.innerHTML;
+            btn.innerHTML = '<i class="fas fa-spinner fa-spin"></i><span>جاري...</span>';
+            btn.disabled = true;
+
+            try {
+                const card = document.querySelector('.vcard-container');
+
+                const canvas = await html2canvas(card, {
+                    backgroundColor: '#0a1628',
+                    scale: 2,
+                    allowTaint: true,
+                    useCORS: false,
+                    logging: false
+                });
+
+                // Try native share (mobile) first, fallback to download (PC)
+                const dataUrl = canvas.toDataURL('image/png');
+                const res = await fetch(dataUrl);
+                const blob = await res.blob();
+                const file = new File([blob], 'Solvana_VCard.png', { type: 'image/png' });
+
+                if (navigator.share && navigator.canShare && navigator.canShare({ files: [file] })) {
+                    try {
+                        await navigator.share({
+                            files: [file],
+                            title: 'Solvana - بطاقة تعريف',
+                            text: 'سولفانا لتوريد وتركيب منظومات الكهروضوئية'
+                        });
+                    } catch (e) {
+                        // User cancelled share, do nothing
+                    }
+                } else {
+                    // Desktop fallback: download the image
+                    const link = document.createElement('a');
+                    link.href = dataUrl;
+                    link.download = 'Solvana_VCard.png';
+                    document.body.appendChild(link);
+                    link.click();
+                    document.body.removeChild(link);
+                }
+
+                btn.innerHTML = '<i class="fas fa-check"></i><span>تم!</span>';
+                setTimeout(() => {
+                    btn.innerHTML = originalHTML;
+                    btn.disabled = false;
+                }, 2000);
+            } catch (err) {
+                console.error('Error capturing image:', err);
+                btn.innerHTML = originalHTML;
+                btn.disabled = false;
+            }
+        }
+
+        // Add entrance animations on load
+        document.addEventListener('DOMContentLoaded', () => {
+            const elements = document.querySelectorAll('.vcard-header, .section-divider, .personal-section, .contact-item, .action-btn, .vcard-footer');
+            elements.forEach((el, index) => {
+                el.style.opacity = '0';
+                el.style.transform = 'translateY(20px)';
+                setTimeout(() => {
+                    el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+                    el.style.opacity = '1';
+                    el.style.transform = 'translateY(0)';
+                }, 100 + index * 80);
+            });
+        });
+    </script>
+</body>
+</html>
