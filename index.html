@@ -1,10 +1,10 @@
-﻿<!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Solvana | بطاقة تعريف</title>
-    <meta name="description" content="سولفانا لتوريد وتركيب منظومات الكهروضوئية - بطاقة تعريف المدير العام">
+    <title>Solvana | vCard</title>
+    <meta name="description" content="Solvana Photovoltaic Systems Supply & Installation - General Manager vCard">
     <link rel="icon" type="image/jpeg" href="solvana_icon.jpeg">
     <link rel="stylesheet" href="styles.css">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Cairo:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
@@ -43,10 +43,8 @@
                 <img src="solvana_icon.jpeg" alt="Solvana Logo" class="company-logo" id="company-logo">
             </div>
             <div class="company-info">
-                <h1 class="company-name-ar">سولفانا</h1>
-                <p class="company-tagline-ar">لتوريد وتركيب منظومات الكهروضوئية</p>
-                <div class="company-name-en">SOLVANA</div>
-                <p class="company-tagline-en">Photovoltaic Systems Supply & Installation</p>
+                <h1 class="company-name">SOLVANA</h1>
+                <p class="company-tagline">Photovoltaic Systems Supply & Installation</p>
             </div>
         </header>
 
@@ -61,10 +59,9 @@
 
         <!-- Personal Info Section -->
         <section class="personal-section">
-            <div class="person-name-ar">ا.م نضال عبد الحميد قريو</div>
+            <div class="person-name">Eng. Nedal A. Grewo</div>
             <div class="person-title">
-                <span class="title-badge">المدير العام</span>
-                <span class="title-badge-en">General Manager</span>
+                <span class="title-badge">General Manager</span>
             </div>
         </section>
 
@@ -75,11 +72,11 @@
                     <i class="fas fa-phone-alt"></i>
                 </div>
                 <div class="contact-details">
-                    <span class="contact-label">هاتف</span>
+                    <span class="contact-label">Phone</span>
                     <span class="contact-value" dir="ltr">0922 991 991</span>
                 </div>
                 <div class="contact-arrow">
-                    <i class="fas fa-chevron-left"></i>
+                    <i class="fas fa-chevron-right"></i>
                 </div>
             </a>
 
@@ -88,11 +85,11 @@
                     <i class="fas fa-envelope"></i>
                 </div>
                 <div class="contact-details">
-                    <span class="contact-label">البريد الإلكتروني</span>
+                    <span class="contact-label">Email</span>
                     <span class="contact-value" dir="ltr">ned.grewo@solavan-ly.com</span>
                 </div>
                 <div class="contact-arrow">
-                    <i class="fas fa-chevron-left"></i>
+                    <i class="fas fa-chevron-right"></i>
                 </div>
             </a>
 
@@ -101,11 +98,11 @@
                     <i class="fab fa-whatsapp"></i>
                 </div>
                 <div class="contact-details">
-                    <span class="contact-label">واتساب</span>
+                    <span class="contact-label">WhatsApp</span>
                     <span class="contact-value" dir="ltr">0922 991 991</span>
                 </div>
                 <div class="contact-arrow">
-                    <i class="fas fa-chevron-left"></i>
+                    <i class="fas fa-chevron-right"></i>
                 </div>
             </a>
         </section>
@@ -114,19 +111,19 @@
         <section class="action-section">
             <a href="tel:+218922991991" class="action-btn call-btn" id="call-button">
                 <i class="fas fa-phone-alt"></i>
-                <span>اتصال</span>
+                <span>Call</span>
             </a>
             <a href="mailto:ned.grewo@solavan-ly.com" class="action-btn email-btn" id="email-button">
                 <i class="fas fa-envelope"></i>
-                <span>بريد</span>
+                <span>Email</span>
             </a>
             <a href="https://wa.me/218922991991" target="_blank" class="action-btn whatsapp-btn" id="whatsapp-button">
                 <i class="fab fa-whatsapp"></i>
-                <span>واتساب</span>
+                <span>WhatsApp</span>
             </a>
             <button class="action-btn save-btn" id="save-contact" onclick="saveAsImage()">
                 <i class="fas fa-download"></i>
-                <span>حفظ</span>
+                <span>Save</span>
             </button>
         </section>
 
@@ -136,7 +133,7 @@
             <div class="footer-content">
                 <div class="energy-badge">
                     <i class="fas fa-bolt"></i>
-                    <span>طاقة متجددة لمستقبل أفضل</span>
+                    <span>Renewable Energy for a Better Future</span>
                     <i class="fas fa-bolt"></i>
                 </div>
                 <p class="copyright">© 2025 Solvana. All rights reserved.</p>
@@ -149,7 +146,7 @@
         async function saveAsImage() {
             const btn = document.getElementById('save-contact');
             const originalHTML = btn.innerHTML;
-            btn.innerHTML = '<i class="fas fa-spinner fa-spin"></i><span>جاري...</span>';
+            btn.innerHTML = '<i class="fas fa-spinner fa-spin"></i><span>Saving...</span>';
             btn.disabled = true;
 
             try {
@@ -173,8 +170,8 @@
                     try {
                         await navigator.share({
                             files: [file],
-                            title: 'Solvana - بطاقة تعريف',
-                            text: 'سولفانا لتوريد وتركيب منظومات الكهروضوئية'
+                            title: 'Solvana - vCard',
+                            text: 'Solvana Photovoltaic Systems Supply & Installation'
                         });
                     } catch (e) {
                         // User cancelled share, do nothing
@@ -189,7 +186,7 @@
                     document.body.removeChild(link);
                 }
 
-                btn.innerHTML = '<i class="fas fa-check"></i><span>تم!</span>';
+                btn.innerHTML = '<i class="fas fa-check"></i><span>Done!</span>';
                 setTimeout(() => {
                     btn.innerHTML = originalHTML;
                     btn.disabled = false;

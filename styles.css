@@ -56,7 +56,7 @@ html {
 }
 
 body {
-    font-family: var(--font-ar);
+    font-family: var(--font-en);
     background: var(--bg-primary);
     color: var(--text-primary);
     min-height: 100vh;
@@ -260,45 +260,26 @@ body {
 }
 
 /* Company name and tagline */
-.company-name-ar {
-    font-family: var(--font-ar);
+.company-name {
+    font-family: var(--font-en);
     font-size: 2.2rem;
     font-weight: 800;
     background: linear-gradient(135deg, var(--orange-400), var(--gold-400), var(--orange-500));
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
-    letter-spacing: 2px;
-    margin-bottom: 4px;
+    letter-spacing: 4px;
+    margin-bottom: 8px;
     line-height: 1.3;
 }
 
-.company-tagline-ar {
-    font-family: var(--font-ar);
+.company-tagline {
+    font-family: var(--font-en);
     font-size: 0.95rem;
     color: var(--text-secondary);
     font-weight: 400;
     line-height: 1.6;
-    margin-bottom: 12px;
-}
-
-.company-name-en {
-    font-family: var(--font-en);
-    font-size: 0.85rem;
-    font-weight: 700;
-    letter-spacing: 6px;
-    color: var(--cyan-400);
-    text-transform: uppercase;
-    opacity: 0.7;
-    margin-bottom: 2px;
-}
-
-.company-tagline-en {
-    font-family: var(--font-en);
-    font-size: 0.72rem;
-    color: var(--text-muted);
-    font-weight: 400;
-    letter-spacing: 1px;
+    margin-bottom: 4px;
 }
 
 /* ========================================
@@ -338,8 +319,8 @@ body {
     padding: 20px 28px 16px;
 }
 
-.person-name-ar {
-    font-family: var(--font-ar);
+.person-name {
+    font-family: var(--font-en);
     font-size: 1.35rem;
     font-weight: 700;
     color: var(--text-primary);
@@ -361,22 +342,10 @@ body {
     background: linear-gradient(135deg, rgba(6, 182, 212, 0.15), rgba(59, 130, 246, 0.1));
     border: 1px solid rgba(34, 211, 238, 0.2);
     border-radius: 50px;
+    font-family: var(--font-en);
     font-size: 0.85rem;
     font-weight: 600;
     color: var(--cyan-400);
-    letter-spacing: 1px;
-}
-
-.title-badge-en {
-    display: inline-block;
-    padding: 6px 20px;
-    background: linear-gradient(135deg, rgba(249, 115, 22, 0.1), rgba(234, 179, 8, 0.08));
-    border: 1px solid rgba(249, 115, 22, 0.18);
-    border-radius: 50px;
-    font-family: var(--font-en);
-    font-size: 0.72rem;
-    font-weight: 500;
-    color: var(--orange-400);
     letter-spacing: 1.5px;
     text-transform: uppercase;
 }
@@ -472,7 +441,7 @@ body {
 }
 
 .contact-item:hover .contact-arrow {
-    transform: translateX(-4px);
+    transform: translateX(4px);
     color: var(--cyan-400);
 }
 
@@ -495,7 +464,7 @@ body {
     padding: 16px 8px;
     border-radius: var(--radius-md);
     text-decoration: none;
-    font-family: var(--font-ar);
+    font-family: var(--font-en);
     font-size: 0.72rem;
     font-weight: 600;
     border: 1px solid var(--border-subtle);
@@ -638,15 +607,15 @@ body {
         height: 100px;
     }
 
-    .company-name-ar {
+    .company-name {
         font-size: 1.8rem;
     }
 
-    .company-tagline-ar {
+    .company-tagline {
         font-size: 0.85rem;
     }
 
-    .person-name-ar {
+    .person-name {
         font-size: 1.2rem;
     }
 
@@ -669,7 +638,7 @@ body {
 }
 
 @media (max-width: 360px) {
-    .company-name-ar {
+    .company-name {
         font-size: 1.6rem;
     }
 
